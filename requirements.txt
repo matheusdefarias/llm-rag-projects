@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-groq
+langchain-openai
+langchain
+faiss-cpu
+chromadb
+sentence-transformers
+tiktoken
+pypdf
+python-dotenv
+ipykernel
